@@ -1,0 +1,12 @@
+<svg viewBox="0 0 520 150" width="520" xmlns="http://www.w3.org/2000/svg" font-family="serif" font-size="14" fill="currentColor"><style>svg{color:#1f2328}@media (prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+<line x1="20" y1="130" x2="240" y2="130" stroke="currentColor"/>
+<line x1="20" y1="30" x2="240" y2="30" stroke="#e5484d" stroke-dasharray="5 4"/>
+<text x="215" y="22" fill="#e5484d">A</text>
+<path d="M30 125 C 70 60, 120 40, 235 33" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="40" y="148">↗ и ограничена сверху ⇒ предел</text>
+<line x1="280" y1="130" x2="500" y2="130" stroke="currentColor"/>
+<line x1="280" y1="110" x2="500" y2="110" stroke="#e5484d" stroke-dasharray="5 4"/>
+<text x="480" y="104" fill="#e5484d">B</text>
+<path d="M290 25 C 320 90, 380 105, 495 108" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="300" y="148">↘ и ограничена снизу ⇒ предел</text>
+</svg>

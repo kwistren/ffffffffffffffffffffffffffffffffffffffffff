@@ -1,0 +1,9 @@
+<svg viewBox="0 0 300 150" width="300" xmlns="http://www.w3.org/2000/svg" font-family="serif" font-size="14" fill="currentColor"><style>svg{color:#1f2328}@media (prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+<line x1="10" y1="125" x2="285" y2="125" stroke="currentColor"/>
+<path d="M285 125 l-9 -4 v8 z"/>
+<line x1="70" y1="145" x2="70" y2="10" stroke="currentColor"/>
+<path d="M70 10 l-4 9 h8 z"/>
+<path d="M20 20 C 55 70, 90 95, 140 110 S 230 121, 280 122" stroke="#3b82f6" stroke-width="2" fill="none"/>
+<text x="150" y="80">y = aˣ, 0 &lt; a &lt; 1</text>
+<text x="278" y="143">x</text>
+</svg>

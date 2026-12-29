@@ -1,0 +1,15 @@
+# Obsidian: локальные настройки и кэш
+.obsidian/
+.trash/
+
+# ОС и редакторы
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+.vscode/
+.idea/
+
+# Служебное
+*.tmp

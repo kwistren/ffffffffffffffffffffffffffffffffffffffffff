@@ -1,0 +1,13 @@
+<svg viewBox="0 0 560 110" width="560" xmlns="http://www.w3.org/2000/svg" font-family="serif" font-size="16" fill="currentColor"><style>svg{color:#1f2328}@media (prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+<line x1="10" y1="55" x2="540" y2="55" stroke="currentColor" stroke-width="1.5"/>
+<path d="M540 55 l-10 -5 v10 z"/>
+<text x="545" y="75">x</text>
+<rect x="220" y="45" width="120" height="20" fill="#22c55e" fill-opacity="0.2" stroke="#22c55e"/>
+<text x="210" y="35" fill="#22c55e">(</text><text x="338" y="35" fill="#22c55e">)</text>
+<text x="195" y="90" font-size="14">a − ε</text><text x="325" y="90" font-size="14">a + ε</text>
+<circle cx="280" cy="55" r="3"/><text x="274" y="90">a</text>
+<g fill="#22c55e"><circle cx="240" cy="55" r="4"/><circle cx="262" cy="55" r="4"/><circle cx="295" cy="55" r="4"/><circle cx="310" cy="55" r="4"/><circle cx="322" cy="55" r="4"/></g>
+<text x="225" y="30" font-size="12" fill="#22c55e">x_{N+1}, x_{N+2}, …</text>
+<g fill="#e5484d"><circle cx="50" cy="55" r="4"/><circle cx="110" cy="55" r="4"/><circle cx="400" cy="55" r="4"/><circle cx="470" cy="55" r="4"/></g>
+<text x="42" y="80" font-size="14">x₁</text><text x="102" y="80" font-size="14">x₂</text><text x="392" y="80" font-size="14">x_N</text><text x="462" y="80" font-size="14">x₃</text>
+</svg>

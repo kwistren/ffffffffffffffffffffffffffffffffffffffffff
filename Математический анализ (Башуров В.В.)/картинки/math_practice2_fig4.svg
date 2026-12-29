@@ -1,0 +1,10 @@
+<svg viewBox="0 0 520 80" width="520" xmlns="http://www.w3.org/2000/svg" font-family="serif" font-size="15" fill="currentColor"><style>svg{color:#1f2328}@media (prefers-color-scheme:dark){svg{color:#e6edf3}}</style>
+<line x1="10" y1="35" x2="500" y2="35" stroke="currentColor" stroke-width="1.5"/>
+<path d="M500 35 l-10 -5 v10 z"/>
+<rect x="115" y="27" width="70" height="16" fill="#e5484d" fill-opacity="0.2" stroke="#e5484d"/>
+<rect x="315" y="27" width="70" height="16" fill="#3b82f6" fill-opacity="0.2" stroke="#3b82f6"/>
+<g fill="#e5484d"><circle cx="40" cy="35" r="4"/><circle cx="130" cy="35" r="3.5"/><circle cx="143" cy="35" r="3.5"/><circle cx="152" cy="35" r="3.5"/></g>
+<g fill="#3b82f6"><circle cx="400" cy="35" r="4"/><circle cx="360" cy="35" r="3.5"/><circle cx="348" cy="35" r="3.5"/></g>
+<text x="135" y="68">−1/2</text><text x="340" y="68">1/2</text><text x="248" y="68">0</text>
+<line x1="255" y1="30" x2="255" y2="40" stroke="currentColor"/>
+</svg>
